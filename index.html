@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <img src="https://i.etsystatic.com/6929341/r/il/197f24/948381736/il_340x270.948381736_2jrl.jpg" alt="Fiesta" />
+    <h1>Invitados a las Fiestas</h1>
+
+    <label>¿Cuántos invitados hay en la Fiesta A?</label>
+    <input type="number" id="cantA"><br><br>
+
+    <label>¿Cuántos invitados hay en la Fiesta B?</label>
+    <input type="number" id="cantB" onblur="ejecutar()"><br><br>
+
+    <button onclick="ejecutar()">Unir Listas</button>
+    <br>
+    <div id="resultado"></div>
+
+    <script src="operaciones.js"></script>
+</body>
+
+</html>
